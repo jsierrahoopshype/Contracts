@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:20:36Z",
+  "updated": "2026-12-01T03:56:17Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -4162,5 +4162,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "54624140bcb024341076ea179f4a25d4c7bba7e96fb1ffd4bcaf9640898bbc88"
+  "inputs_sha256": "f265f50ab7b3b413d65ca5d6cbf0b3a963fd43856e48a693302e51fdcd927cb1"
 }
