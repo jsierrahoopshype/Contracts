@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:50:53Z",
+  "updated": "2026-12-03T15:55:22Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -2257,13 +2257,6 @@
       "joined_season": "2024-25",
       "continuous_seasons": 3
     },
-    "Kevin Porter Jr.": {
-      "team": "MIL",
-      "team_id": 1610612749,
-      "player_id": 1629645,
-      "joined_season": "2024-25",
-      "continuous_seasons": 2
-    },
     "Myles Turner": {
       "team": "MIL",
       "team_id": 1610612749,
@@ -2297,13 +2290,6 @@
       "team_id": 1610612749,
       "player_id": null,
       "joined_season": "2026-27",
-      "continuous_seasons": 1
-    },
-    "Cam Thomas": {
-      "team": "MIL",
-      "team_id": 1610612749,
-      "player_id": 1630560,
-      "joined_season": "2025-26",
       "continuous_seasons": 1
     },
     "Caris LeVert": {
@@ -3041,6 +3027,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Kevin Porter Jr.": {
+      "team": "ORL",
+      "team_id": 1610612753,
+      "player_id": 1629645,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Nikola Vu\u010devi\u0107": {
       "team": "ORL",
       "team_id": 1610612753,
@@ -3510,6 +3503,13 @@
       "joined_season": "2025-26",
       "continuous_seasons": 2
     },
+    "Maxime Raynaud": {
+      "team": "SAC",
+      "team_id": 1610612758,
+      "player_id": 1642875,
+      "joined_season": "2025-26",
+      "continuous_seasons": 2
+    },
     "Precious Achiuwa": {
       "team": "SAC",
       "team_id": 1610612758,
@@ -3578,13 +3578,6 @@
       "team_id": 1610612758,
       "player_id": null,
       "joined_season": "2026-27",
-      "continuous_seasons": 1
-    },
-    "Maxime Raynaud": {
-      "team": "SAC",
-      "team_id": 1610612758,
-      "player_id": 1642875,
-      "joined_season": "2025-26",
       "continuous_seasons": 1
     },
     "Russell Westbrook": {
@@ -3853,6 +3846,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Nate Bittle": {
+      "team": "TOR",
+      "team_id": 1610612761,
+      "player_id": null,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Lauri Markkanen": {
       "team": "UTA",
       "team_id": 1610612762,
@@ -3921,6 +3921,13 @@
       "team_id": 1610612762,
       "player_id": 1642396,
       "joined_season": "2025-26",
+      "continuous_seasons": 1
+    },
+    "Cam Thomas": {
+      "team": "UTA",
+      "team_id": 1610612762,
+      "player_id": 1630560,
+      "joined_season": "2026-27",
       "continuous_seasons": 1
     },
     "Darryn Peterson": {
@@ -4162,5 +4169,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "d15448f44358702c4769481e34bd9bafc8552cfaca8df989e4616ef1e4eb4a08"
+  "inputs_sha256": "ecb023724d5acd47f9947c004756b7c2681dca7716331fa08ad6a48e857289af"
 }
