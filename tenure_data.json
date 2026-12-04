@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:55:22Z",
+  "updated": "2026-12-04T21:30:07Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -801,6 +801,13 @@
       "joined_season": "2025-26",
       "continuous_seasons": 1
     },
+    "Khalifa Diop": {
+      "team": "CLE",
+      "team_id": 1610612739,
+      "player_id": null,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Mario Hezonja": {
       "team": "CLE",
       "team_id": 1610612739,
@@ -826,6 +833,13 @@
       "team": "CLE",
       "team_id": 1610612739,
       "player_id": 1631212,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
+    "Zack Austin": {
+      "team": "CLE",
+      "team_id": 1610612739,
+      "player_id": null,
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
@@ -4169,5 +4183,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "ecb023724d5acd47f9947c004756b7c2681dca7716331fa08ad6a48e857289af"
+  "inputs_sha256": "1a88ed325c91866d984698712da068f13a9af7cad6fbb3dd550957cbc5024e78"
 }
