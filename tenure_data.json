@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:20:28Z",
+  "updated": "2026-12-08T03:00:15Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -799,6 +799,13 @@
       "team_id": 1610612739,
       "player_id": 1641801,
       "joined_season": "2025-26",
+      "continuous_seasons": 1
+    },
+    "Ernest Udeh Jr.": {
+      "team": "CLE",
+      "team_id": 1610612739,
+      "player_id": null,
+      "joined_season": "2026-27",
       "continuous_seasons": 1
     },
     "Khalifa Diop": {
@@ -4183,5 +4190,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "1fc2b2b61131b2a4472139318a86eb3f51692c4fee9294279584935b3eb52db3"
+  "inputs_sha256": "35d343c1d2f6f0c6fe40203f23fe740b7ee3b488719298bc7c46b93a33123946"
 }
