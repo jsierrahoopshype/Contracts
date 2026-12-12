@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:38:24Z",
+  "updated": "2026-12-12T06:35:27Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -2544,13 +2544,6 @@
       "joined_season": "2022-23",
       "continuous_seasons": 5
     },
-    "Dejounte Murray": {
-      "team": "NOP",
-      "team_id": 1610612740,
-      "player_id": 1627749,
-      "joined_season": "2024-25",
-      "continuous_seasons": 3
-    },
     "Karlo Matkovi\u0107": {
       "team": "NOP",
       "team_id": 1610612740,
@@ -3291,6 +3284,13 @@
       "team_id": 1610612756,
       "player_id": 1630175,
       "joined_season": "2025-26",
+      "continuous_seasons": 1
+    },
+    "Dejounte Murray": {
+      "team": "PHX",
+      "team_id": 1610612756,
+      "player_id": 1627749,
+      "joined_season": "2026-27",
       "continuous_seasons": 1
     },
     "Duop Reath": {
@@ -4197,5 +4197,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "5d546cdafad6c0eecd91f4aa64a1922e8f72b4b188c8fadf0233d1222f9599b3"
+  "inputs_sha256": "77244d93af15031db48340079ebcc31835b03aaf146ea915bba8c7f51bd754ae"
 }
