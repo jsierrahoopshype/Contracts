@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:35:27Z",
+  "updated": "2026-12-13T05:15:19Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -2327,6 +2327,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Cormac Ryan": {
+      "team": "MIL",
+      "team_id": 1610612749,
+      "player_id": null,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Gary Harris": {
       "team": "MIL",
       "team_id": 1610612749,
@@ -4197,5 +4204,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "77244d93af15031db48340079ebcc31835b03aaf146ea915bba8c7f51bd754ae"
+  "inputs_sha256": "add70b404046403cfc9215e5b32fdfeaf36452df69ca53f2512aa64b93719b02"
 }
