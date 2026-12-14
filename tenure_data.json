@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:15:19Z",
+  "updated": "2026-12-14T04:25:50Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -241,6 +241,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Jordan Poole": {
+      "team": "BKN",
+      "team_id": 1610612751,
+      "player_id": 1629673,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Joshua Jefferson": {
       "team": "BKN",
       "team_id": 1610612751,
@@ -281,6 +288,13 @@
       "team_id": 1610612751,
       "player_id": 1630534,
       "joined_season": "2025-26",
+      "continuous_seasons": 1
+    },
+    "Trey Murphy III": {
+      "team": "BKN",
+      "team_id": 1610612751,
+      "player_id": 1630530,
+      "joined_season": "2026-27",
       "continuous_seasons": 1
     },
     "Tyler Bilodeau": {
@@ -339,6 +353,13 @@
       "joined_season": "2024-25",
       "continuous_seasons": 3
     },
+    "Amari Williams": {
+      "team": "BOS",
+      "team_id": 1610612738,
+      "player_id": 1642873,
+      "joined_season": "2025-26",
+      "continuous_seasons": 2
+    },
     "Hugo Gonz\u00e1lez": {
       "team": "BOS",
       "team_id": 1610612738,
@@ -359,13 +380,6 @@
       "player_id": 1631199,
       "joined_season": "2025-26",
       "continuous_seasons": 2
-    },
-    "Amari Williams": {
-      "team": "BOS",
-      "team_id": 1610612738,
-      "player_id": 1642873,
-      "joined_season": "2025-26",
-      "continuous_seasons": 1
     },
     "Chris Cenac Jr.": {
       "team": "BOS",
@@ -2537,13 +2551,6 @@
       "joined_season": "2021-22",
       "continuous_seasons": 6
     },
-    "Trey Murphy III": {
-      "team": "NOP",
-      "team_id": 1610612740,
-      "player_id": 1630530,
-      "joined_season": "2021-22",
-      "continuous_seasons": 6
-    },
     "Zion Williamson": {
       "team": "NOP",
       "team_id": 1610612740,
@@ -2590,13 +2597,6 @@
       "team": "NOP",
       "team_id": 1610612740,
       "player_id": 1642847,
-      "joined_season": "2025-26",
-      "continuous_seasons": 2
-    },
-    "Jordan Poole": {
-      "team": "NOP",
-      "team_id": 1610612740,
-      "player_id": 1629673,
       "joined_season": "2025-26",
       "continuous_seasons": 2
     },
@@ -4204,5 +4204,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "add70b404046403cfc9215e5b32fdfeaf36452df69ca53f2512aa64b93719b02"
+  "inputs_sha256": "3a1917b29c88abd1fcfdf1933f79e2006accd2ff8c281378dbc915818a295580"
 }
