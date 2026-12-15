@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:25:50Z",
+  "updated": "2026-12-15T10:51:17Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -108,6 +108,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Jalen Wilson": {
+      "team": "ATL",
+      "team_id": 1610612737,
+      "player_id": 1630592,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Kingston Flemings": {
       "team": "ATL",
       "team_id": 1610612737,
@@ -150,13 +157,6 @@
       "joined_season": "2023-24",
       "continuous_seasons": 4
     },
-    "Jalen Wilson": {
-      "team": "BKN",
-      "team_id": 1610612751,
-      "player_id": 1630592,
-      "joined_season": "2023-24",
-      "continuous_seasons": 3
-    },
     "Ben Saraf": {
       "team": "BKN",
       "team_id": 1610612751,
@@ -196,13 +196,6 @@
       "team": "BKN",
       "team_id": 1610612751,
       "player_id": 1631169,
-      "joined_season": "2025-26",
-      "continuous_seasons": 2
-    },
-    "Michael Porter Jr.": {
-      "team": "BKN",
-      "team_id": 1610612751,
-      "player_id": 1629008,
       "joined_season": "2025-26",
       "continuous_seasons": 2
     },
@@ -1242,13 +1235,6 @@
       "joined_season": "2025-26",
       "continuous_seasons": 2
     },
-    "Tobias Harris": {
-      "team": "DET",
-      "team_id": 1610612765,
-      "player_id": 202699,
-      "joined_season": "2024-25",
-      "continuous_seasons": 2
-    },
     "Ebuka Okorie": {
       "team": "DET",
       "team_id": 1610612765,
@@ -1919,13 +1905,6 @@
       "team_id": 1610612747,
       "player_id": 1629012,
       "joined_season": "2026-27",
-      "continuous_seasons": 1
-    },
-    "Drew Timme": {
-      "team": "LAL",
-      "team_id": 1610612747,
-      "player_id": 1631166,
-      "joined_season": "2025-26",
       "continuous_seasons": 1
     },
     "Jaden Hardy": {
@@ -2656,6 +2635,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Michael Porter Jr.": {
+      "team": "NOP",
+      "team_id": 1610612740,
+      "player_id": 1629008,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Trendon Watford": {
       "team": "NOP",
       "team_id": 1610612740,
@@ -3300,6 +3286,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Drew Timme": {
+      "team": "PHX",
+      "team_id": 1610612756,
+      "player_id": 1631166,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Duop Reath": {
       "team": "PHX",
       "team_id": 1610612756,
@@ -3755,6 +3748,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Tobias Harris": {
+      "team": "SAS",
+      "team_id": 1610612759,
+      "player_id": 202699,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Scottie Barnes": {
       "team": "TOR",
       "team_id": 1610612761,
@@ -4168,6 +4168,13 @@
       "joined_season": "2025-26",
       "continuous_seasons": 1
     },
+    "John Ukomadu": {
+      "team": "WAS",
+      "team_id": 1610612764,
+      "player_id": null,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Kadary Richmond": {
       "team": "WAS",
       "team_id": 1610612764,
@@ -4204,5 +4211,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "3a1917b29c88abd1fcfdf1933f79e2006accd2ff8c281378dbc915818a295580"
+  "inputs_sha256": "28e01507de4cf0b2bccb73a881ff334fcda0c2a3ec5292a50a12b26e15da55f0"
 }
