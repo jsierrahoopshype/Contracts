@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:51:17Z",
+  "updated": "2026-12-17T18:29:02Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -641,6 +641,13 @@
       "continuous_seasons": 1
     },
     "Dailyn Swain": {
+      "team": "CHI",
+      "team_id": 1610612741,
+      "player_id": null,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
+    "Drew Peterson": {
       "team": "CHI",
       "team_id": 1610612741,
       "player_id": null,
@@ -4211,5 +4218,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "28e01507de4cf0b2bccb73a881ff334fcda0c2a3ec5292a50a12b26e15da55f0"
+  "inputs_sha256": "c13647b9f98b891b0b6edae4789bf93041961fddf95445d1585cb7441f7a42a1"
 }
