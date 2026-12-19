@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:10:02Z",
+  "updated": "2026-12-19T17:40:31Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -203,13 +203,6 @@
       "team": "BKN",
       "team_id": 1610612751,
       "player_id": 1642849,
-      "joined_season": "2025-26",
-      "continuous_seasons": 2
-    },
-    "Terance Mann": {
-      "team": "BKN",
-      "team_id": 1610612751,
-      "player_id": 1629611,
       "joined_season": "2025-26",
       "continuous_seasons": 2
     },
@@ -2649,6 +2642,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Terance Mann": {
+      "team": "NOP",
+      "team_id": 1610612740,
+      "player_id": 1629611,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Trendon Watford": {
       "team": "NOP",
       "team_id": 1610612740,
@@ -4218,5 +4218,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "d6f2ee3839d3885198a0535e29a37850a24fc2efc79a99b517e73473460a67f2"
+  "inputs_sha256": "51d849c5389e726effdd9de4fd57503584811db156caba65073340e3244d52fb"
 }
