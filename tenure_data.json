@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:40:31Z",
+  "updated": "2026-12-20T17:49:08Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -1102,6 +1102,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Derrick Jones Jr.": {
+      "team": "DEN",
+      "team_id": 1610612743,
+      "player_id": 1627884,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Jonas Valan\u010di\u016bnas": {
       "team": "DEN",
       "team_id": 1610612743,
@@ -1109,10 +1116,24 @@
       "joined_season": "2025-26",
       "continuous_seasons": 1
     },
+    "Kris Dunn": {
+      "team": "DEN",
+      "team_id": 1610612743,
+      "player_id": 1627739,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Marvin Bagley III": {
       "team": "DEN",
       "team_id": 1610612743,
       "player_id": 1628963,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
+    "Rui Hachimura": {
+      "team": "DEN",
+      "team_id": 1610612743,
+      "player_id": 1629060,
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
@@ -1690,25 +1711,11 @@
       "joined_season": "2024-25",
       "continuous_seasons": 3
     },
-    "Derrick Jones Jr.": {
-      "team": "LAC",
-      "team_id": 1610612746,
-      "player_id": 1627884,
-      "joined_season": "2024-25",
-      "continuous_seasons": 3
-    },
     "Jordan Miller": {
       "team": "LAC",
       "team_id": 1610612746,
       "player_id": 1641757,
       "joined_season": "2023-24",
-      "continuous_seasons": 3
-    },
-    "Kris Dunn": {
-      "team": "LAC",
-      "team_id": 1610612746,
-      "player_id": 1627739,
-      "joined_season": "2024-25",
       "continuous_seasons": 3
     },
     "Brook Lopez": {
@@ -1813,13 +1820,6 @@
       "team": "LAC",
       "team_id": 1610612746,
       "player_id": null,
-      "joined_season": "2026-27",
-      "continuous_seasons": 1
-    },
-    "Rui Hachimura": {
-      "team": "LAC",
-      "team_id": 1610612746,
-      "player_id": 1629060,
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
@@ -4218,5 +4218,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "51d849c5389e726effdd9de4fd57503584811db156caba65073340e3244d52fb"
+  "inputs_sha256": "3cacee6e81e146f3bdaed218a5affd35d4804fa23ff034c621958931aa616604"
 }
