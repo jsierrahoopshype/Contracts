@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:49:08Z",
+  "updated": "2026-12-21T21:41:54Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -1627,6 +1627,13 @@
       "joined_season": "2023-24",
       "continuous_seasons": 4
     },
+    "Johnny Furphy": {
+      "team": "IND",
+      "team_id": 1610612754,
+      "player_id": 1642277,
+      "joined_season": "2024-25",
+      "continuous_seasons": 3
+    },
     "Ivica Zubac": {
       "team": "IND",
       "team_id": 1610612754,
@@ -1641,19 +1648,19 @@
       "joined_season": "2025-26",
       "continuous_seasons": 2
     },
-    "Johnny Furphy": {
-      "team": "IND",
-      "team_id": 1610612754,
-      "player_id": 1642277,
-      "joined_season": "2024-25",
-      "continuous_seasons": 2
-    },
     "Kobe Brown": {
       "team": "IND",
       "team_id": 1610612754,
       "player_id": 1641738,
       "joined_season": "2025-26",
       "continuous_seasons": 2
+    },
+    "Blake Wesley": {
+      "team": "IND",
+      "team_id": 1610612754,
+      "player_id": 1631104,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
     },
     "Braden Smith": {
       "team": "IND",
@@ -1764,13 +1771,6 @@
       "team": "LAC",
       "team_id": 1610612746,
       "player_id": null,
-      "joined_season": "2026-27",
-      "continuous_seasons": 1
-    },
-    "Blake Wesley": {
-      "team": "LAC",
-      "team_id": 1610612746,
-      "player_id": 1631104,
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
@@ -4218,5 +4218,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "3cacee6e81e146f3bdaed218a5affd35d4804fa23ff034c621958931aa616604"
+  "inputs_sha256": "9746ffa8866cd1bef6ddb5235104f5ec5c3c1a08d935770deee4f9040381a363"
 }
