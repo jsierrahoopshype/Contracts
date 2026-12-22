@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:41:54Z",
+  "updated": "2026-12-22T13:22:56Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -1004,13 +1004,6 @@
       "joined_season": "2015-16",
       "continuous_seasons": 12
     },
-    "Aaron Gordon": {
-      "team": "DEN",
-      "team_id": 1610612743,
-      "player_id": 203932,
-      "joined_season": "2020-21",
-      "continuous_seasons": 7
-    },
     "Zeke Nnaji": {
       "team": "DEN",
       "team_id": 1610612743,
@@ -1683,13 +1676,6 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
-    "Kam Jones": {
-      "team": "IND",
-      "team_id": 1610612754,
-      "player_id": 1642880,
-      "joined_season": "2025-26",
-      "continuous_seasons": 1
-    },
     "Kelly Oubre Jr.": {
       "team": "IND",
       "team_id": 1610612754,
@@ -1766,6 +1752,13 @@
       "player_id": 1642949,
       "joined_season": "2025-26",
       "continuous_seasons": 2
+    },
+    "Aaron Gordon": {
+      "team": "LAC",
+      "team_id": 1610612746,
+      "player_id": 203932,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
     },
     "Baba Miller": {
       "team": "LAC",
@@ -2338,6 +2331,13 @@
       "team": "MIL",
       "team_id": 1610612749,
       "player_id": 1631170,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
+    "Kam Jones": {
+      "team": "MIL",
+      "team_id": 1610612749,
+      "player_id": 1642880,
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
@@ -4218,5 +4218,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "9746ffa8866cd1bef6ddb5235104f5ec5c3c1a08d935770deee4f9040381a363"
+  "inputs_sha256": "5867295a8bf2501ed98fce299f84dd3c55b844abe94225d08ed9ad56263d900c"
 }
