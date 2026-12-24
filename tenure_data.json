@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:22:34Z",
+  "updated": "2026-12-24T13:21:48Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -1536,6 +1536,13 @@
       "joined_season": "2025-26",
       "continuous_seasons": 1
     },
+    "Julian Phillips": {
+      "team": "HOU",
+      "team_id": 1610612745,
+      "player_id": 1641763,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Marcus Smart": {
       "team": "HOU",
       "team_id": 1610612745,
@@ -1547,6 +1554,13 @@
       "team": "HOU",
       "team_id": 1610612745,
       "player_id": 1631131,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
+    "Quadir Copeland": {
+      "team": "HOU",
+      "team_id": 1610612745,
+      "player_id": null,
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
@@ -2493,13 +2507,6 @@
       "team_id": 1610612750,
       "player_id": 1630228,
       "joined_season": "2026-27",
-      "continuous_seasons": 1
-    },
-    "Julian Phillips": {
-      "team": "MIN",
-      "team_id": 1610612750,
-      "player_id": 1641763,
-      "joined_season": "2025-26",
       "continuous_seasons": 1
     },
     "LaMelo Ball": {
@@ -3895,6 +3902,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Tyreke Key": {
+      "team": "TOR",
+      "team_id": 1610612761,
+      "player_id": null,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Lauri Markkanen": {
       "team": "UTA",
       "team_id": 1610612762,
@@ -4218,5 +4232,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "5a1a8796d7f9e280ff5662ea1c692e632f4c4d865eb0c3b7f74433a53123d8a7"
+  "inputs_sha256": "0d74317fb69cd10b8500e1b594e299a28157f8d560fb5f6f91c3ff9231efdf72"
 }
