@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:21:57Z",
+  "updated": "2026-12-26T13:21:26Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -2418,6 +2418,13 @@
       "joined_season": "2024-25",
       "continuous_seasons": 3
     },
+    "Donte DiVincenzo": {
+      "team": "MIN",
+      "team_id": 1610612750,
+      "player_id": 1628978,
+      "joined_season": "2024-25",
+      "continuous_seasons": 3
+    },
     "Jaylen Clark": {
       "team": "MIN",
       "team_id": 1610612750,
@@ -2437,13 +2444,6 @@
       "team_id": 1610612750,
       "player_id": 1630245,
       "joined_season": "2025-26",
-      "continuous_seasons": 2
-    },
-    "Donte DiVincenzo": {
-      "team": "MIN",
-      "team_id": 1610612750,
-      "player_id": 1628978,
-      "joined_season": "2024-25",
       "continuous_seasons": 2
     },
     "Joan Beringer": {
@@ -4232,5 +4232,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "5e306a3db16f1efec7ab2cd78b5d97e45e2f5bd3d9c17b68fb33bff2edfd6478"
+  "inputs_sha256": "5df5423c74b4533eeb0fcb5b636888c5c0555009bea78fddf9b93a8b98edc74e"
 }
