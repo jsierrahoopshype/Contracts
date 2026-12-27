@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:21:26Z",
+  "updated": "2026-12-27T13:21:58Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -1004,13 +1004,6 @@
       "joined_season": "2015-16",
       "continuous_seasons": 12
     },
-    "Zeke Nnaji": {
-      "team": "DEN",
-      "team_id": 1610612743,
-      "player_id": 1630192,
-      "joined_season": "2020-21",
-      "continuous_seasons": 7
-    },
     "Christian Braun": {
       "team": "DEN",
       "team_id": 1610612743,
@@ -1837,6 +1830,13 @@
       "joined_season": "2025-26",
       "continuous_seasons": 1
     },
+    "Zeke Nnaji": {
+      "team": "LAC",
+      "team_id": 1610612746,
+      "player_id": 1630192,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Austin Reaves": {
       "team": "LAL",
       "team_id": 1610612747,
@@ -2255,13 +2255,6 @@
       "team_id": 1610612749,
       "player_id": 1641748,
       "joined_season": "2023-24",
-      "continuous_seasons": 3
-    },
-    "Gary Trent Jr.": {
-      "team": "MIL",
-      "team_id": 1610612749,
-      "player_id": 1629018,
-      "joined_season": "2024-25",
       "continuous_seasons": 3
     },
     "Jericho Sims": {
@@ -3454,6 +3447,13 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
+    "Gary Trent Jr.": {
+      "team": "POR",
+      "team_id": 1610612757,
+      "player_id": 1629018,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Ja Morant": {
       "team": "POR",
       "team_id": 1610612757,
@@ -4232,5 +4232,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "5df5423c74b4533eeb0fcb5b636888c5c0555009bea78fddf9b93a8b98edc74e"
+  "inputs_sha256": "2607bce63d96c0ae782b9c409e6e5365c7962b26d1cbf413f42b81b192aef146"
 }
