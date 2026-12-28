@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:21:58Z",
+  "updated": "2026-12-28T13:23:36Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -134,6 +134,13 @@
       "team_id": 1610612737,
       "player_id": 1642365,
       "joined_season": "2025-26",
+      "continuous_seasons": 1
+    },
+    "Rafael Castro": {
+      "team": "ATL",
+      "team_id": 1610612737,
+      "player_id": null,
+      "joined_season": "2026-27",
       "continuous_seasons": 1
     },
     "Zuby Ejiofor": {
@@ -4232,5 +4239,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "2607bce63d96c0ae782b9c409e6e5365c7962b26d1cbf413f42b81b192aef146"
+  "inputs_sha256": "b970964d8876b0ee8a73ab13e73f6d176cf5c23f328e16084fe0ea4ef65a0874"
 }
