@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:22:42Z",
+  "updated": "2027-01-01T13:21:49Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -3636,6 +3636,13 @@
       "joined_season": "2025-26",
       "continuous_seasons": 1
     },
+    "Sean Pedulla": {
+      "team": "SAC",
+      "team_id": 1610612758,
+      "player_id": null,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
     "Keldon Johnson": {
       "team": "SAS",
       "team_id": 1610612759,
@@ -4239,5 +4246,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "9c187dd1996e7d67a7ba009558ff354fb9e307766e2e8a72336b316a59620df2"
+  "inputs_sha256": "e6396ea1beb8d0bacd9921dc853c0c3bb9a317eefca1a48d006e0ac805e81ac5"
 }
