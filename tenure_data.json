@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:21:49Z",
+  "updated": "2027-01-02T13:21:48Z",
   "season": "2026-27",
   "source": "tenure_baseline_2025-26.json + nba-player-data rs-season-2027.csv (team of latest game)",
   "players": {
@@ -977,6 +977,13 @@
       "continuous_seasons": 1
     },
     "Sergio de Larrea": {
+      "team": "DAL",
+      "team_id": 1610612742,
+      "player_id": null,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
+    "Tarik Biberovi\u0107": {
       "team": "DAL",
       "team_id": 1610612742,
       "player_id": null,
@@ -3874,13 +3881,6 @@
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
-    "Chucky Hepburn": {
-      "team": "TOR",
-      "team_id": 1610612761,
-      "player_id": 1642935,
-      "joined_season": "2025-26",
-      "continuous_seasons": 1
-    },
     "Jaden Bradley": {
       "team": "TOR",
       "team_id": 1610612761,
@@ -3997,6 +3997,13 @@
       "team": "UTA",
       "team_id": 1610612762,
       "player_id": 1630560,
+      "joined_season": "2026-27",
+      "continuous_seasons": 1
+    },
+    "Chucky Hepburn": {
+      "team": "UTA",
+      "team_id": 1610612762,
+      "player_id": 1642935,
       "joined_season": "2026-27",
       "continuous_seasons": 1
     },
@@ -4246,5 +4253,5 @@
       "continuous_seasons": 1
     }
   },
-  "inputs_sha256": "e6396ea1beb8d0bacd9921dc853c0c3bb9a317eefca1a48d006e0ac805e81ac5"
+  "inputs_sha256": "da397ff1d9456dd78d159198b3d01c2912396ca1982a8ab4241f052cbb493af0"
 }
